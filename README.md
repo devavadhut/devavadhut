@@ -1,23 +1,35 @@
-﻿<h1 align="center">Hi, I'm Avadhut Auti 👋</h1>
+﻿<h1 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" />
+  Hi, I'm Avadhut Auti
+</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&width=500&lines=Full-Stack+Developer;AI+Explorer;Cloud+Builder;Problem+Solver" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1200&color=7C3AED&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+Explorer;Cloud+Builder;Problem+Solver" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devavadhut&style=for-the-badge&color=blueviolet" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Full+Stack%20Development-00D9FF?style=for-the-badge" alt="Focus" />
+  <img src="https://komarev.com/ghpvc/?username=devavadhut&style=for-the-badge&color=blueviolet" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Focus-FullStack%20%7C%20AI-7C3AED?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Learning-LLM%20Models-FF6B6B?style=for-the-badge" alt="Learning" />
+  <img src="https://img.shields.io/badge/Builds-Scalable%20Solutions-00D9FF?style=for-the-badge" alt="Building" />
 </p>
 
 ## 🚀 About Me
 
-I’m a curious developer who loves turning ideas into real-world digital experiences. I enjoy building products, exploring modern technologies, and continuously improving my skills in backend, cloud, and AI-driven development.
+I’m a developer who enjoys turning ideas into working products and learning by building. I like solving real-world problems with modern tools, clean architecture, and practical logic.
 
-- 🔭 Currently working on: [TDP Extension](https://github.com/devavadhut/TDP-Extension)
-- 🌱 Learning: Training and working with LLM models
-- 💬 Ask me about: Full-Stack Development, APIs, Cloud, and scalable systems
+- 🔭 Currently building: [TDP Extension](https://github.com/devavadhut/TDP-Extension)
+- 🌱 Learning: LLMs, AI workflows, and intelligent app design
+- 💬 Ask me about: Full-stack development, APIs, cloud systems, and scalable solutions
 - 📫 Email: autiavadhut@gmail.com
-- ⚡ Fun fact: I believe every challenge is a chance to level up.
+- ⚡ Fun fact: I believe every challenge is a step toward a better skillset.
+
+## 🧩 Current Focus
+
+- Building impactful project experiences
+- Exploring Cloud + AI integrations
+- Improving backend and product thinking
+- Constantly learning through hands-on development
 
 ## 🌐 Connect With Me
 
@@ -33,7 +45,7 @@ I’m a curious developer who loves turning ideas into real-world digital experi
   </a>
 </p>
 
-## 🧠 Tech Stack
+## 🛠️ Tech Stack
 
 <p align="left">
   <a href="https://developer.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="40" height="40" /></a>
@@ -58,15 +70,15 @@ I’m a curious developer who loves turning ideas into real-world digital experi
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devavadhut&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=devavadhut&show_icons=true&theme=radical&hide_border=true&title_color=7C3AED&icon_color=00D9FF&text_color=E4E4E7" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=devavadhut&show_icons=true&theme=tokyonight&layout=compact&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=devavadhut&show_icons=true&theme=radical&layout=compact&hide_border=true&title_color=7C3AED&text_color=E4E4E7" alt="Top Languages" />
 </p>
 
 ---
 
 <p align="center">
-  <i>Building ideas, shipping solutions, and growing every day.</i>
+  <i>Building bold ideas, shipping real solutions, and growing every day.</i>
 </p>
